@@ -1,0 +1,89 @@
+/* Global CSS (mobile-first) — keep it light so Bootstrap can do its job */
+
+/* Make sizing predictable */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito Sans", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.5;
+  background: #fff;
+  color: #212529; /* Bootstrap text color */
+}
+
+/* Titles + strong required by spec */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+strong {
+  font-weight: 600;
+}
+
+/* Responsive media by default */
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Links: keep Bootstrap look, but remove weird defaults */
+a {
+  text-decoration: none;
+}
+
+/* NAV (spec) */
+.nav-link.active {
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Cards hover effects (spec) */
+.card.hover-card {
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card.hover-card:hover {
+  background-color: #efefef;
+  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
+}
+
+/* Buttons hover (spec) */
+.btn {
+  transition: filter 0.2s ease;
+}
+
+.btn:hover {
+  filter: brightness(92%);
+}
+
+/* Footer hover effects (spec) */
+footer a:hover {
+  font-weight: 600;
+}
+
+footer .footer-social a {
+  transition: color 0.2s ease;
+}
+
+footer .footer-social a:hover {
+  color: #fff !important;
+}
